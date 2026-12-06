@@ -1,0 +1,8 @@
+torch
+torchvision
+gradio
+google-genai
+scikit-learn
+matplotlib
+seaborn
+pandas
