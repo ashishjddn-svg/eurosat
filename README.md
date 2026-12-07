@@ -112,4 +112,4 @@ Gemini.
 
 ## Repository
 
-Project repository: https://github.com/ashishjddn-svg/eurosat?utm_source=chatgpt.com
+Project repository: https://github.com/ashishjddn-svg/eurosat
